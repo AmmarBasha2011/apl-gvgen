@@ -1,20 +1,21 @@
 {
- "name": "gvgen",
- "package": "GvGen",
- "version": "1.0.0",
- "title": "مكتبة gvgen للغة APL",
- "description": "مكتبة gvgen للغة APL. كلمات عربية للغة APL تلف حزمة gvgen.",
- "entry": "gvgen_funcs.py",
- "license": "PSF-2.0",
- "python": ">=3.9",
- "requires": [
-  "GvGen"
- ],
- "libraries": [],
- "keywords": [
-  "apl",
-  "arabic",
-  "gvgen"
- ],
- "homepage": "https://github.com/AmmarBasha2011/apl-gvgen"
+  "name": "gvgen",
+  "package": "GvGen",
+  "version": "1.0.0",
+  "title": "مكتبة gvgen للغة APL",
+  "description": "مكتبة gvgen للغة APL. كلمات عربية للغة APL تلف حزمة gvgen.",
+  "entry": "gvgen_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "GvGen",
+    "six"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "gvgen"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-gvgen"
 }
