@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة gvgen للغة APL
 
 مكتبة gvgen للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `gvgen`.
